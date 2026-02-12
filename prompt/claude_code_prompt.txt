@@ -1,0 +1,14 @@
+## 1
+このディレクトリで、カップル向けチャットアプリ 'Nook' の開発を開始します。 技術スタックは Next.js (App Router), TypeScript, Tailwind CSS, Supabase を使用します。 まず、Next.js のプロジェクトを現在のディレクトリに初期化してください。PWAの設定も念頭に置いてください。
+
+## 2
+Supabase 用の supabase/migrations/ ディレクトリを作成し、データベーススキーマを定義するSQLファイルを作成してください。 workspaces, channels, messages, profiles のテーブルが必要です。 各テーブルの定義が終わったら、Supabase の環境変数を設定するための .env.local.example を作成してください。
+
+## 3
+components/chat ディレクトリを作成し、チャンネル一覧を表示する Sidebar.tsx と、メッセージを表示する MessageList.tsx を作成してください。 デザインは 'Nook' という名前にふさわしく、角が丸くて柔らかい、温かみのあるUIにしてください。
+
+## 4
+Supabase の Realtime 機能を使って、messages テーブルの挿入を監視し、新しいメッセージが届いたら即座に MessageList に反映されるように hooks を実装してください。
+
+## 5
+next-pwa を導入して、このアプリを PWA として動作させてください。 スマホのホーム画面に追加したときに、ネイティブアプリのように見えるよう manifest.json とアイコン設定を行ってください。
